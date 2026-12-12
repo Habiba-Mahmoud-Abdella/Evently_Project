@@ -1,0 +1,41 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "evently-d93a0",
+          "appId": "1:293977523406:android:cb2bf14d05a45a7c4d3c9f",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "evenly-app-c13-sun-7-pm",
+          "appId": "1:558436605630:ios:f945062b4f2b11d2f148ef",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "evently-d93a0",
+          "configurations": {
+            "android": "1:293977523406:android:cb2bf14d05a45a7c4d3c9f"
+          }
+        }
+      },
+      "macos": {
+        "default": {
+          "projectId": "evenly-app-c13-sun-7-pm",
+          "appId": "1:558436605630:ios:f945062b4f2b11d2f148ef",
+          "uploadDebugSymbols": false,
+          "fileOutput": "macos/Runner/GoogleService-Info.plist"
+        }
+      }
+    }
+  },
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  }
+}
